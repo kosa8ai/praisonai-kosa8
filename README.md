@@ -1,5 +1,7 @@
 # praisonai-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 [kosa8 Cloud](https://kosa8.com) microVM sandboxes as a [PraisonAI](https://github.com/MervinPraison/PraisonAI) sandbox backend.
 
 Installing the package registers `kosa8` in PraisonAI's `praisonai.sandbox` entry-point group. Then `SandboxConfig(sandbox_type="kosa8")` and `Agent(..., tools_run_on="kosa8")` run code and shell tools in a kosa8 Cloud sandbox: a microVM with its own kernel, created on first use and deleted when the sandbox stops.
@@ -22,7 +24,7 @@ You need a kosa8 Cloud API key. Create one in the kosa8 Cloud dashboard and expo
 export KOSA8_API_KEY=k8c_live_...
 ```
 
-kosa8 Cloud is a paid service; plans start at $29/month. See [kosa8.com](https://kosa8.com) for plans.
+New accounts start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month. See [pricing](https://kosa8.com/pricing/).
 
 ## Quick start
 
