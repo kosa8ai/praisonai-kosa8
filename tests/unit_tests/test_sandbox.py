@@ -42,7 +42,7 @@ def creates(cloud: FakeCloud) -> list[dict]:
 
 def test_exports() -> None:
     assert praisonai_kosa8.Kosa8Sandbox is Kosa8Sandbox
-    assert praisonai_kosa8.__version__ == "0.1.0"
+    assert praisonai_kosa8.__version__ == "0.1.1"
 
 
 def test_entry_point_registered() -> None:

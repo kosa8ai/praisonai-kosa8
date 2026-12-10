@@ -24,7 +24,7 @@ You need a kosa8 Cloud API key. Create one in the kosa8 Cloud dashboard and expo
 export KOSA8_API_KEY=k8c_live_...
 ```
 
-New accounts start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month. See [pricing](https://kosa8.com/pricing/).
+New accounts start on Starter: free, no card; [pricing](https://kosa8.com/pricing/) lists what it includes. Paid plans start at $29 a month.
 
 ## Quick start
 
