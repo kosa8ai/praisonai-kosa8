@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "praisonai-kosa8"
-version = "0.1.1"
+version = "0.1.2"
 description = "kosa8 Cloud microVM sandbox backend for PraisonAI"
 readme = "README.md"
 license = { text = "MIT" }
