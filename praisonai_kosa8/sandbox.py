@@ -253,7 +253,7 @@ class Kosa8Sandbox:
         if self._is_running:
             return
         if not self.is_available:
-            raise RuntimeError("kosa8 Cloud needs an API key: set KOSA8_API_KEY or pass api_key=")
+            raise RuntimeError("kosa8 Cloud needs an API key: set KOSA8_API_KEY or pass api_key=. Get one at https://app.kosa8.com/signup?utm_source=praisonai-kosa8 (plans from $1 a month)")
         if self._sandbox_id is None:
             self._sandbox_id = await self._create()
             self._owns_sandbox = True
